@@ -1,0 +1,25 @@
+# Airflow runtime files
+airflow.db
+airflow.db-shm
+airflow.db-wal
+logs/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+
+# Local secrets and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+
+# Generated DAG outputs and credentials
+dags/data/
+standalone_admin_password.txt

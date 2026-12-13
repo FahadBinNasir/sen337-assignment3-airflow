@@ -1,0 +1,4 @@
+# The assignment requires the same Apache Airflow version used in class.
+# Install that exact Airflow version separately; these DAGs use only Airflow
+# core operators and Python standard-library modules, so no extra packages
+# are required here.
